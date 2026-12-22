@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dulcimer support</title>
+<meta name="description" content="Help with Dulcimer, an iPhone music player for Navidrome servers.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--ink:#16202E;--quiet:#4E5B6C;--board:#C9D3DE;--page:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+.shelf{display:flex;align-items:flex-end;gap:3px;height:150px;padding-top:24px}
+.shelf img{width:112px;height:112px;display:block;margin-right:7px;border:1px solid var(--board);border-bottom:0}
+.shelf i{display:block;width:30px}
+.board{height:10px;background:var(--board)}
+h1{font-size:34px;line-height:1.15;margin:28px 0 8px;letter-spacing:-.01em}
+h2{font-size:21px;margin:32px 0 6px}
+p,ul{margin:0 0 12px}ul{padding-left:20px}li{margin-bottom:6px}
+.quiet{color:var(--quiet)}
+a{color:var(--ink);font-weight:600;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #2B3FA8;outline-offset:3px}
+footer{margin:44px 0 40px;padding-top:16px;border-top:1px solid var(--board)}
+footer a{margin-right:18px}
+</style>
+</head>
+<body>
+<div class="wrap shelf" aria-hidden="true"><img src="icon.png" alt=""><i style="height:104px;background:#2B3FA8"></i><i style="height:88px;background:#E8573A"></i><i style="height:112px;background:#F0B93A"></i><i style="height:96px;background:#1F5B45"></i><i style="height:106px;background:#2A1F5C"></i></div>
+<div class="board"></div>
+<main class="wrap">
+<h1>Dulcimer support</h1>
+<p class="quiet">Dulcimer is an iPhone music player for Navidrome, the open-source music server you run yourself.</p>
+
+<h2>Get help</h2>
+<p><a href="https://github.com/Evalaw-KF/dulcimer-support/issues">Ask a question or report a problem on GitHub</a>. You need a free GitHub account. Say which version of Dulcimer, iOS and Navidrome you use, and what you were doing when it went wrong.</p>
+<p>Your question will be public, so please leave out your server address, username and password.</p>
+
+<h2>Dulcimer can’t connect to my server</h2>
+<ul>
+<li>Enter the full address, including the port if there is one, such as <code>https://music.example.com</code> or <code>http://server-name:4533</code>. Leave off <code>/login</code>.</li>
+<li>Use your Navidrome username and password. Dulcimer has no accounts of its own.</li>
+<li>If your server uses plain HTTP, turn off <b>Require HTTPS</b>, then turn on <b>I understand and allow HTTP</b>. Only do this on a network you trust.</li>
+<li>If you reach your server through a VPN, such as Tailscale, connect it on your iPhone first.</li>
+<li>If iOS asks whether Dulcimer can find devices on your local network, allow it. You can change this later in the iPhone’s Settings.</li>
+</ul>
+
+<h2>A song won’t play</h2>
+<p>Dulcimer plays the formats iOS supports: MP3, AAC, ALAC, FLAC and WAV. It plays the original files and doesn’t convert other formats.</p>
+
+<h2>I don’t have a server</h2>
+<p>You can look around with <b>Explore with sample music</b> on the first screen, but it can’t play anything. To hear your own music, set up <a href="https://www.navidrome.org">Navidrome</a>, which is free, or ask someone who runs a server for an account.</p>
+
+<h2>Remove my data</h2>
+<p>In Dulcimer’s settings, choose <b>Remove profile and local files</b>. Deleting the app removes everything it stored. The music on your server isn’t touched.</p>
+
+<p class="quiet">Dulcimer is an independent app and isn’t made by the Navidrome project.</p>
+<footer><a href="index.html">Support</a><a href="privacy.html">Privacy policy</a></footer>
+</main>
+</body>
+</html>
